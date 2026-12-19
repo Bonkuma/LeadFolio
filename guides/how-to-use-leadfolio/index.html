@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Use LeadFolio: A Screen-by-Screen Guide · LeadFolio</title>
+<meta name="description" content="Learn how to use every screen in LeadFolio, from Today and 1:1 pre-reads to Meetings, Strategy and Insights, with tips for getting the most out of each.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://leadfolio.co/guides/how-to-use-leadfolio/">
+<meta property="og:title" content="How to Use LeadFolio: A Screen-by-Screen Guide · LeadFolio">
+<meta property="og:description" content="Learn how to use every screen in LeadFolio, from Today and 1:1 pre-reads to Meetings, Strategy and Insights, with tips for getting the most out of each.">
+<meta property="og:url" content="https://leadfolio.co/guides/how-to-use-leadfolio/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LeadFolio">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M63 19.5 A33 33 0 1 0 81.2 41' stroke='%233B5BA9' stroke-width='10' fill='none' stroke-linecap='round'/%3E%3Cpath d='M39 31 V67 H63' stroke='%233B5BA9' stroke-width='10' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M77 6 C78.4 19 79.6 22.6 85 25 C79.6 27.4 78.4 29 77 34 C75.6 29 74.4 27.4 69 25 C74.4 22.6 75.6 19 77 6 Z' fill='%23C73E29'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Use LeadFolio: A Screen-by-Screen Guide",
+  "description": "Learn how to use every screen in LeadFolio, from Today and 1:1 pre-reads to Meetings, Strategy and Insights, with tips for getting the most out of each.",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "mainEntityOfPage": "https://leadfolio.co/guides/how-to-use-leadfolio/",
+  "author": {
+    "@type": "Person",
+    "name": "Alfred Bonilla"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LeadFolio",
+    "url": "https://leadfolio.co/",
+    "email": "contact@leadfolio.co"
+  }
+}
+</script>
+<style>
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(/fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(/fonts/inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(/fonts/space-grotesk-latin-700-normal.woff2) format("woff2")}
+:root{--ink:#18181B;--muted:#52525B;--line:#E4E4E7;--soft:#F4F4F5;--coral:#C73E29;--coral-deep:#A3321F;--coral-soft:#FDECE9;--slate:#3B5BA9;--slate-soft:#E9EDF7;--max:1120px}
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.15;letter-spacing:-.02em;margin:0}
+a{color:var(--coral-deep)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;z-index:20}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--slate);outline-offset:3px;border-radius:6px}
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--slate);font:700 19px "Space Grotesk",Inter,sans-serif;letter-spacing:-.01em}
+.brand .mark{width:30px;height:30px}
+.brand b{color:var(--coral);font-weight:700}
+.nav{display:flex;gap:4px;margin-left:auto;align-items:center}
+.nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px}
+.nav a:hover{color:var(--ink);background:var(--soft)}
+.nav a[aria-current]{color:var(--ink)}
+@media (max-width:720px){.nav a.hide-sm{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:1.5px solid var(--coral);color:var(--coral-deep);background:#fff}
+.btn:hover{background:var(--coral-soft)}
+.btn.primary{background:var(--coral);color:#fff}
+.btn.primary:hover{background:var(--coral-deep);border-color:var(--coral-deep)}
+.btn.sm{min-height:40px;padding:0 14px;font-size:14px}
+.nav .btn.sm{color:#fff;margin-left:6px;white-space:nowrap}
+@media (max-width:420px){.hide-xs{display:none}.brand{font-size:17px}.nav a{padding:10px 8px}}
+
+.art-head{padding:56px 0 40px;background:radial-gradient(1000px 420px at 90% 0%,var(--slate-soft),transparent 60%),radial-gradient(800px 380px at 0% 100%,var(--coral-soft),transparent 60%)}
+.col{max-width:720px;margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--coral-deep);margin-bottom:14px;text-decoration:none}
+.art-head h1{font-size:clamp(34px,5vw,50px)}
+.art-head .dek{font-size:20px;color:var(--muted);margin:18px 0 20px}
+.byline{font-size:15px;color:var(--muted)}
+.byline strong{color:var(--ink)}
+article{padding:40px 0 24px}
+article p,article ul,article ol{margin:0 0 20px}
+article h2{font-size:clamp(26px,3.4vw,32px);margin:48px 0 16px}
+article h3{font-size:20px;margin:28px 0 10px}
+article li{margin:8px 0}
+article ul{padding-left:22px}
+article li::marker{color:var(--coral)}
+.pull{border-left:4px solid var(--coral);padding:4px 0 4px 20px;margin:28px 0;font:700 22px/1.35 "Space Grotesk",Inter,sans-serif;color:var(--ink)}
+.qs{background:var(--soft);border-radius:18px;padding:24px 26px 8px;margin:8px 0 24px}
+.qs h3{margin-top:4px}
+.qs ul{margin-bottom:18px}
+.app{background:var(--slate-soft);border-radius:20px;padding:28px 28px 8px;margin:48px 0 8px}
+.app h2{margin-top:0}
+.app .kicker{font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 24px}
+.ctas .btn.ghost{border-color:var(--ink);color:var(--ink);cursor:default}
+.ctas .btn.ghost:hover{background:#fff}
+footer.site{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--muted);font-size:14px;margin-top:48px}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+footer.site nav{display:flex;flex-wrap:wrap;gap:6px 20px;margin-left:auto}
+footer.site a{color:var(--muted);text-decoration:none;font-weight:600}
+footer.site a:hover{color:var(--ink)}
+.list{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:16px}
+.list a{display:block;padding:22px 24px;border:1px solid var(--line);border-radius:18px;text-decoration:none;color:var(--ink)}
+.list a:hover{border-color:var(--coral);background:var(--coral-soft)}
+.list h2{font-size:22px;margin:0 0 6px}
+.list p{margin:0;color:var(--muted);font-size:16px}
+.menu-btn{display:none;width:44px;height:40px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);align-items:center;justify-content:center;cursor:pointer;padding:0;margin-left:4px}
+.menu-btn svg{width:20px;height:20px}
+.menu{display:none;position:absolute;top:100%;left:16px;right:16px;margin-top:6px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 48px -20px rgba(24,24,27,.35);padding:8px;flex-direction:column}
+.menu.open{display:flex}
+.menu a{padding:12px 14px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}
+.menu a:hover{background:var(--soft)}
+@media (max-width:720px){.menu-btn{display:inline-flex}}
+@media (min-width:721px){.menu.open{display:none}}
+@media (max-width:380px){.top .wrap{gap:10px;padding:0 14px}.nav .btn.sm{padding:0 10px;font-size:13px}.menu-btn{width:40px}}
+
+.toc{background:var(--soft);border-radius:18px;padding:18px 24px;margin:0 0 32px}
+.toc summary{font:700 18px "Space Grotesk",Inter,sans-serif;cursor:pointer;min-height:32px}
+.toc ol{margin:12px 0 4px;padding-left:24px;columns:2;column-gap:32px;font-size:16px}
+.toc li{margin:4px 0;break-inside:avoid}
+.toc a{text-decoration:none}.toc a:hover{text-decoration:underline}
+@media (max-width:560px){.toc ol{columns:1}}
+article h2{scroll-margin-top:84px}
+.steps{padding-left:24px}.steps li::marker{color:var(--coral);font-weight:700}
+.tip{background:var(--coral-soft);border-radius:16px;padding:16px 22px 2px;margin:8px 0 24px;clear:both}
+.tip-h{display:block;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--coral-deep);margin-bottom:4px}
+.tip p{margin:0 0 14px}
+.shot{float:right;width:220px;margin:6px 0 20px 28px}
+.shot img{display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(24,24,27,.45)}
+.shot figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+@media (max-width:640px){.shot{float:none;width:min(260px,70%);margin:8px auto 24px}}
+article h2{clear:both}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{font-weight:600;cursor:pointer;padding:10px 0;min-height:44px;display:flex;align-items:center}
+.faq details p{margin:0 0 14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="/" aria-label="LeadFolio home"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M63 19.5 A33 33 0 1 0 81.2 41" stroke="currentColor" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M39 31 V67 H63" stroke="currentColor" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M77 6 C78.4 19 79.6 22.6 85 25 C79.6 27.4 78.4 29 77 34 C75.6 29 74.4 27.4 69 25 C74.4 22.6 75.6 19 77 6 Z" fill="#C73E29"/></svg><span>Lead<b>Folio</b></span></a>
+  <nav class="nav" aria-label="Main">
+   <a class="hide-sm" href="/#features">Features</a>
+   <a class="hide-sm" href="/#pro">Pro</a>
+   <a class="hide-sm" href="/guides/" aria-current="page">Guides</a>
+   <a class="btn primary sm" href="https://app.leadfolio.co"><span>Open <span class="hide-xs">the </span>web app</span></a>
+   <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </nav>
+ </div>
+<nav class="menu" id="menu" aria-label="Menu"><a href="/#features">Features</a><a href="/#pro">Pro</a><a href="/#privacy">Privacy</a><a href="/guides/">Guides</a><a href="/#support">Support</a></nav>
+</header>
+
+<main id="main">
+<header class="art-head">
+ <div class="col">
+  <a class="eyebrow" href="/guides/">Guide · Using LeadFolio</a>
+  <h1>How to Use LeadFolio: A Screen-by-Screen Guide</h1>
+  <p class="dek">What each screen is for, how to use it, and the habits that get the most out of it.</p>
+  <p class="byline">By <strong>Alfred Bonilla</strong>, creator of LeadFolio · <time datetime="2026-12-19">December 19, 2026</time> · 14 min read</p>
+ </div>
+</header>
+
+<article class="col">
+<nav class="toc" aria-labelledby="toc-h">
+ <details open>
+ <summary id="toc-h">In this guide</summary>
+ <ol>
+  <li><a href="#getting-started">Getting started</a></li>
+  <li><a href="#today">Today</a></li>
+  <li><a href="#team">Team and person pages</a></li>
+  <li><a href="#one-on-ones">Running a 1:1</a></li>
+  <li><a href="#quick-notes">Quick notes, the Inbox and widgets</a></li>
+  <li><a href="#meetings">Meetings</a></li>
+  <li><a href="#strategy">Strategy</a></li>
+  <li><a href="#insights">Insights</a></li>
+  <li><a href="#reflection">Weekly reflection and quotes</a></li>
+  <li><a href="#pro">LeadFolio Pro</a></li>
+  <li><a href="#web">Using the web app</a></li>
+  <li><a href="#settings">Settings, privacy and your data</a></li>
+  <li><a href="#faq">Common questions</a></li>
+ </ol>
+ </details>
+</nav>
+
+<p>LeadFolio has five tabs: <strong>Today</strong>, <strong>Team</strong>, <strong>Strategy</strong>, <strong>Meetings</strong> and <strong>Insights</strong>. Today tells you what needs your attention. Team holds a page for each direct report. Meetings covers everything that isn't a 1:1. Strategy keeps your vision and priorities in one place. Insights shows how you're doing as a leader over time.</p>
+<p>You don't need to set up everything at once. Add your team, hold a few 1:1s, and the rest of the app fills in around them.</p>
+
+<h2 id="getting-started">1. Getting started</h2>
+<p>Download LeadFolio from the <a href="https://apps.apple.com/app/id6838887560">App Store</a>, or open the web app at <a href="https://app.leadfolio.co">app.leadfolio.co</a>. Sign in with your email address. Your account is the same everywhere, so notes you take on your iPhone appear on your iPad and in the web app.</p>
+<p>On your first visit, Today shows a short <strong>Get started</strong> checklist:</p>
+<ol class="steps">
+ <li><strong>Add your first direct report.</strong> This creates their page and starts tracking your 1:1 rhythm with them.</li>
+ <li><strong>Set this quarter's theme.</strong> One line about what matters most this quarter. It appears on Today and in your all-hands plans.</li>
+ <li><strong>Try Quick note.</strong> Capture a thought in a couple of seconds, then file it later.</li>
+</ol>
+<p>When you're done, tap <strong>Hide</strong> and the checklist goes away.</p>
+<div class="tip"><span class="tip-h">Use it well</span><p>Add your whole team in one sitting. LeadFolio can only tell you who's overdue for a 1:1 if it knows everyone you're responsible for.</p></div>
+
+<h2 id="today">2. Today</h2>
+<figure class="shot"><img src="/guides/how-to-use-leadfolio/images/today.webp" width="560" height="1218" loading="lazy" alt="The Today screen in LeadFolio, showing a greeting, the quote of the day, the quarter's theme and the people due for a 1:1."><figcaption>Today</figcaption></figure>
+<p>Today is your start-of-day screen. Open it before your first meeting and you'll know where to spend your attention.</p>
+<ul>
+ <li><strong>Quote of the day</strong> and <strong>this quarter's theme.</strong> Tap the theme to open Strategy.</li>
+ <li><strong>Due for a 1:1.</strong> Everyone whose 1:1 is due, based on the rhythm you set for them. Tap <strong>Pre-read →</strong> to prepare before you meet.</li>
+ <li><strong>Your follow-ups.</strong> Everything you've promised, from 1:1s and other meetings. Tick one off when it's done; tap <strong>Undo</strong> if you tapped too soon.</li>
+ <li><strong>Next team meeting</strong> and <strong>Epics at risk</strong> from Strategy.</li>
+ <li><strong>Inbox</strong> for quick notes you haven't filed yet.</li>
+ <li><strong>Weekly reflection</strong>, with a prompt like "What did I model this week? Who needs more of my time?"</li>
+</ul>
+<p>Use <strong>✎ Quick note</strong> at the top to capture something right away, and <strong>⚙︎ Settings</strong> for your account and preferences.</p>
+<div class="tip"><span class="tip-h">Use it well</span><p>Aim to keep "Your follow-ups" short. A long list usually means you're promising more than you can deliver, and your team notices that before you do.</p></div>
+
+<h2 id="team">3. Team and person pages</h2>
+<figure class="shot"><img src="/guides/how-to-use-leadfolio/images/team.webp" width="560" height="815" loading="lazy" alt="The Team tab in LeadFolio, showing a tile for each direct report."><figcaption>Team</figcaption></figure>
+<p>The Team tab has a tile for each direct report. Tap <strong>+ Add</strong> to add someone, and enter:</p>
+<ul>
+ <li><strong>Name</strong> and <strong>role.</strong></li>
+ <li><strong>Meet every:</strong> weekly, bi-weekly, monthly or quarterly. LeadFolio uses this rhythm to tell you who's due, and flags anyone it's been much longer than that since you last met.</li>
+</ul>
+<p>Use the search bar to find people, notes and follow-ups across your whole team.</p>
+<h3>A person's page</h3>
+<p>Tap a tile to open that person's page. It holds everything about your working relationship:</p>
+<ul>
+ <li><strong>Goals and preferences.</strong> What they're working toward and how they like to work, one per line.</li>
+ <li><strong>Pulse Points.</strong> Morale, workload and growth potential, each set to Low, OK or High at every 1:1. They're your read of how things are going, not a score, and they show you trends over time.</li>
+ <li><strong>1:1s.</strong> Every 1:1 you've held, with its agenda, notes and follow-ups.</li>
+ <li><strong>Follow-ups.</strong> Open items, each owned by you or by them.</li>
+</ul>
+<p>When someone leaves your team, choose <strong>Archive (left my team)</strong>. Their history is kept, and you can <strong>Restore</strong> them later.</p>
+<div class="tip"><span class="tip-h">Use it well</span><p>Write goals in their words, not yours. Read them back before each 1:1 and ask what's changed. It keeps growth on the agenda without needing a formal review. For more on this, read <a href="/guides/effective-one-on-one-meetings/">How to run effective 1:1 meetings</a>.</p></div>
+
+<h2 id="one-on-ones">4. Running a 1:1</h2>
+<figure class="shot"><img src="/guides/how-to-use-leadfolio/images/one-on-one.webp" width="560" height="1218" loading="lazy" alt="A 1:1 in LeadFolio, showing the agenda, Pulse Points, notes and follow-ups."><figcaption>A 1:1</figcaption></figure>
+<h3>Before: the pre-read</h3>
+<p>Open <strong>Pre-read</strong> from Today or from the person's page. It gathers their goals, recent Pulse Points, open follow-ups, and what's happened since you last met.</p>
+<p>Tap <strong>✦ Prepare pre-read</strong> for a summary, themes, questions to ask and possible follow-ups. On supported iPhones and iPads this runs on your device, and your notes don't leave it. Tap <strong>+ Agenda</strong> on any question to add it to the 1:1. With <a href="#pro">LeadFolio Pro</a>, <strong>Deeper pre-read with Claude</strong> reads your last 30 days of 1:1s for more context.</p>
+<h3>During: agenda, notes and Pulse Points</h3>
+<ol class="steps">
+ <li>On the person's page, tap <strong>Start today's 1:1</strong>. For a conversation you've already had, choose <strong>Log a past 1:1</strong>, or use <strong>Change date</strong>.</li>
+ <li><strong>Agenda.</strong> Add topics, or tap a suggestion to add it. Quick notes you've filed as topics for this person wait under <strong>To raise</strong>; tap <strong>+ Agenda</strong> to use one. <strong>✦ Build agenda</strong> drafts topics, such as follow-ups still open from last time.</li>
+ <li><strong>Notes.</strong> Type, dictate with the keyboard's mic, or on iPad tap <strong>✎ Write</strong> to write with Apple Pencil. <strong>Convert to text</strong> turns your handwriting into typed notes, and you can check the text before it's added.</li>
+ <li><strong>Pulse Points.</strong> Set morale, workload and growth potential.</li>
+</ol>
+<p>LeadFolio saves as you go. If you lose your connection, it shows <strong>Not saved · Retry</strong> and keeps trying.</p>
+<h3>After: follow-ups</h3>
+<p>Add each promise as a follow-up and choose who owns it: you or them. Yours appear on Today. Open items carry into your next 1:1 until they're done.</p>
+<p>The <strong>Assistant</strong> can summarize your notes and suggest follow-ups you might have missed. Review each one, then add the ones you want.</p>
+<h3>Writing on a reMarkable</h3>
+<p>Prefer paper? Download the <a href="/guides/one-on-one-meeting-template/">free 1:1 template</a>, use it on your reMarkable, then import it: choose <strong>⤓ Import</strong> in a 1:1's notes, or <strong>Import from template</strong> on Meetings to create a 1:1 from a filled-in template. You check every field before anything is saved, and you can keep the original PDF to view your handwriting later.</p>
+<div class="tip"><span class="tip-h">Use it well</span><p>Let them speak first. Open by asking what's on their mind before you go through your own topics. Write follow-ups as you go, while you're both still in the room, and read them back at the end so you agree on who owns what.</p></div>
+
+<h2 id="quick-notes">5. Quick notes, the Inbox and widgets</h2>
+<p>Good observations come at bad times, like walking out of a meeting or late at night. Quick note captures them in seconds so you can deal with them later.</p>
+<ul>
+ <li><strong>Capture:</strong> tap <strong>✎ Quick note</strong> on Today, or use a widget or the Control Center button on iPhone. Choose who it's for if you know, or leave it blank. Tap the keyboard's mic to dictate.</li>
+ <li><strong>File:</strong> unfiled notes wait in the <strong>Inbox</strong> on Today. Tap <strong>File…</strong> to turn a note into an agenda topic or follow-up for a person, add it to a meeting, or delete it.</li>
+</ul>
+<h3>Widgets (iPhone and iPad)</h3>
+<p>Touch and hold your Home Screen or Lock Screen, tap <strong>Customize</strong> or <strong>+</strong>, and search for LeadFolio. The widgets show who's due next, your open follow-ups and a Quick note button. You can also add the <strong>LeadFolio Quick note</strong> control to Control Center.</p>
+<p>Widgets show only first names and counts, never your notes. To hide names on the Lock Screen too, turn off <strong>Settings › Widgets › Show names on Lock Screen</strong>.</p>
+<div class="tip"><span class="tip-h">Use it well</span><p>Empty the Inbox once a week, ideally during your weekly reflection. A note you never file is a promise you've forgotten.</p></div>
+
+<h2 id="meetings">6. Meetings</h2>
+<figure class="shot"><img src="/guides/how-to-use-leadfolio/images/meetings.webp" width="560" height="1218" loading="lazy" alt="The Meetings tab in LeadFolio, listing meeting types and upcoming meetings."><figcaption>Meetings</figcaption></figure>
+<p>The Meetings tab handles everything that isn't a 1:1. Each meeting type has its own planner:</p>
+<ul>
+ <li><strong>Staff:</strong> pre-reads, decisions needed, and an update from each direct report. Can repeat weekly, bi-weekly or monthly.</li>
+ <li><strong>All-hands:</strong> your quarterly theme, a win to share, a story that brings the theme to life, one ask of everyone, and a quote to close on.</li>
+ <li><strong>Offsite:</strong> the goal ("What should be true when we leave?") and the sessions.</li>
+ <li><strong>Skip-level:</strong> whose team, questions to ask, and topics to listen for.</li>
+ <li><strong>General:</strong> who's in the room and the agenda. Can repeat on a schedule.</li>
+</ul>
+<p>Tap <strong>+ New meeting</strong>, give it a title, choose whether it repeats, then <strong>Create and open</strong>. A type's page shows what's <strong>Next up</strong>, what's coming, and follow-ups <strong>Carrying over</strong> from the last one. <strong>Start next →</strong> opens the next meeting.</p>
+<h3>Shout-out inbox</h3>
+<p>Capture a win the moment you hear about it, tag who it's about, and add it to an upcoming meeting later. All-hands planners suggest unused shout-outs automatically.</p>
+<div class="tip"><span class="tip-h">Use it well</span><p>Capture shout-outs all week, not the night before an all-hands. Specific recognition, delivered soon after the work, means far more than a list of names read from a slide.</p></div>
+
+<h2 id="strategy">7. Strategy</h2>
+<figure class="shot"><img src="/guides/how-to-use-leadfolio/images/strategy.webp" width="560" height="1218" loading="lazy" alt="The Strategy tab in LeadFolio, showing the vision, quarterly theme and initiatives with epics."><figcaption>Strategy</figcaption></figure>
+<p>Strategy keeps the big picture close to your daily work. It's organized by fiscal year, which you set in <strong>Settings › Your rhythm</strong>.</p>
+<ul>
+ <li><strong>Vision:</strong> one sentence about the future your team is building, over several years. When you <strong>Revise</strong> it, you can note why.</li>
+ <li><strong>Quarterly theme:</strong> shown on Today and in your all-hands plans.</li>
+ <li><strong>Initiatives:</strong> 3–5 big themes for the year. Break each into <strong>epics</strong> with an owner, a target quarter and a status: Not started, On track, At risk or Done. At-risk epics appear on Today.</li>
+ <li><strong>Changes this year:</strong> significant changes to the active year are logged automatically, so you can explain later why plans changed.</li>
+</ul>
+<p>At year end, the <strong>Year-end review</strong> walks through each epic: carry it forward, mark it complete, or retire it with a lesson learned. Then check whether your vision still holds. You can plan next year as a draft before it starts.</p>
+<div class="tip"><span class="tip-h">Use it well</span><p>Connect your 1:1s to strategy. When someone owns an epic, ask about it in their 1:1: not where it stands, but how they feel about where it stands.</p></div>
+
+<h2 id="insights">8. Insights</h2>
+<figure class="shot"><img src="/guides/how-to-use-leadfolio/images/insights.webp" width="560" height="1218" loading="lazy" alt="The Insights tab in LeadFolio, showing 1:1 rhythm, team pulse and follow-through."><figcaption>Insights</figcaption></figure>
+<p>Insights is a mirror for your own leadership, not a report on your team. Choose a period (the last 30 days, the last 90 days or this quarter) to see:</p>
+<ul>
+ <li><strong>1:1 rhythm:</strong> how many people you met on their rhythm.</li>
+ <li><strong>Team pulse:</strong> how Pulse Points have moved, who's worth a check-in, and what changed at each person's last 1:1.</li>
+ <li><strong>Follow-through:</strong> follow-ups opened and closed, the average time to close, how many open items are yours versus theirs, and the oldest ones still open.</li>
+ <li><strong>Meetings and recognition:</strong> how many meetings you held, and how many shout-outs you mentioned in a meeting.</li>
+</ul>
+<p><strong>Recap</strong> writes a short summary of the period. Tap <strong>Reflect on it →</strong> to take it into your weekly reflection.</p>
+<div class="tip"><span class="tip-h">Use it well</span><p>Watch the oldest open follow-ups. If the oldest items are all yours, your team is waiting on you.</p></div>
+
+<h2 id="reflection">9. Weekly reflection and quotes</h2>
+<p><strong>Weekly reflection</strong> on Today takes about five minutes and is private to you. Answer the week's prompt in a sentence or two. Over time, your past reflections show how your leadership has changed.</p>
+<p>The <strong>quote library</strong> powers the quote of the day and the closing quote in your all-hands plans. Add quotes with an author, source and tags, and tap ★ to make a favorite come up more often.</p>
+
+<h2 id="pro">10. LeadFolio Pro</h2>
+<figure class="shot"><img src="/guides/how-to-use-leadfolio/images/pre-read.webp" width="560" height="1218" loading="lazy" alt="A pre-read in LeadFolio with a summary, themes and questions to ask."><figcaption>A pre-read</figcaption></figure>
+<p>Everything above is free. LeadFolio Pro adds Claude, an AI model made by Anthropic, at the moments where more context helps:</p>
+<ul>
+ <li><strong>Deeper pre-reads</strong> before a 1:1.</li>
+ <li><strong>Meeting summaries</strong> from your notes.</li>
+ <li><strong>Insights recaps</strong> of how you're leading.</li>
+</ul>
+<p>Pro costs $7.99 a month or $59.99 a year, with the first week free. Subscribe in the iPhone or iPad app from <strong>Settings › LeadFolio Pro</strong>. Your subscription then works in the web app too.</p>
+<p>Claude only runs when you tap a Claude button, and only after you've agreed to what's sent. Anthropic doesn't use your notes to train its models, and your email address is never sent. You can turn Claude off any time in <strong>Settings › LeadFolio Pro</strong>; the on-device assistant keeps working without it. LeadFolio never scores or rates people.</p>
+
+<h2 id="web">11. Using the web app</h2>
+<p>The web app at <a href="https://app.leadfolio.co">app.leadfolio.co</a> uses the same account and data as the iPhone and iPad app. It's handy at your desk, during video calls, or on a computer without your phone nearby.</p>
+<p>A few things are only on iPhone and iPad:</p>
+<ul>
+ <li>Widgets and the Control Center button</li>
+ <li>Writing with Apple Pencil</li>
+ <li>The on-device assistant, which uses Apple's on-device model</li>
+ <li>Subscribing to Pro (once you've subscribed, Pro works on the web too)</li>
+</ul>
+<p>For your security, the web app signs you out after 15 minutes without activity.</p>
+
+<h2 id="settings">12. Settings, privacy and your data</h2>
+<ul>
+ <li><strong>Passkeys:</strong> add a passkey to sign in with Face ID, Touch ID or your device passcode instead of an email code.</li>
+ <li><strong>Your rhythm:</strong> the month your fiscal year starts, and the day your week starts.</li>
+ <li><strong>On-device assistant:</strong> show or hide Summarize, Suggest follow-ups, Build agenda and Tidy up. These use Apple's on-device model, and your notes stay on your device.</li>
+ <li><strong>Widgets:</strong> choose whether names appear on the Lock Screen.</li>
+ <li><strong>reMarkable:</strong> get the meeting template and instructions for using it.</li>
+ <li><strong>Export my data:</strong> download everything in your account.</li>
+ <li><strong>Delete account:</strong> permanently delete your account and everything in it.</li>
+</ul>
+<p>LeadFolio has no ads and no third-party tracking in the app. Read the full <a href="/privacy.html">Privacy Policy</a>.</p>
+
+<h2 id="faq">13. Common questions</h2>
+<div class="faq">
+<details><summary>Can my team see what I write about them?</summary><p>No. LeadFolio is your private workspace. Nothing is shared with your team unless you choose to share it, for example by sharing a pre-read.</p></details>
+<details><summary>Do I need an iPhone?</summary><p>No. You can use everything except the iPhone and iPad features above in the web app. You'll need the iPhone or iPad app to subscribe to Pro.</p></details>
+<details><summary>What does "overdue" mean on Team?</summary><p>It means it's been much longer than the rhythm you set since your last 1:1 with that person. Hold a 1:1, or log a past one, and it clears.</p></details>
+<details><summary>How do I cancel Pro?</summary><p>Go to <strong>Settings › LeadFolio Pro › Manage subscription</strong> in the app, or manage it in your Apple Account subscriptions.</p></details>
+<details><summary>I got a new phone. How do I get my notes back?</summary><p>Install LeadFolio and sign in with the same email. Your notes are stored in your account, so they come back. If you subscribe to Pro, tap <strong>Restore purchases</strong> in Settings.</p></details>
+<details><summary>How do I get help?</summary><p>Email <a href="mailto:contact@leadfolio.co">contact@leadfolio.co</a>.</p></details>
+</div>
+
+<section class="app" aria-labelledby="app-h">
+<span class="kicker">Get started</span>
+<h2 id="app-h">Try LeadFolio</h2>
+<p>Add your team today and hold your next 1:1 with a pre-read in hand.</p>
+<div class="ctas">
+ <a class="btn primary" href="https://app.leadfolio.co">Open the web app</a>
+ <a class="btn" href="https://apps.apple.com/app/id6838887560">Get the iPhone app</a>
+</div>
+</section>
+</article>
+</main>
+
+<footer class="site">
+ <div class="wrap">
+  <span>© 2026 LeadFolio</span>
+  <nav aria-label="Footer">
+   <a href="/guides/">Guides</a>
+   <a href="/#support">Support</a>
+   <a href="/privacy.html">Privacy Policy</a>
+   <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+   <a href="mailto:contact@leadfolio.co">Contact</a>
+  </nav>
+ </div>
+</footer>
+<script>
+(function(){var b=document.querySelector('.menu-btn'),m=document.getElementById('menu');if(!b||!m)return;function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+b.addEventListener('click',function(e){e.stopPropagation();set(!m.classList.contains('open'))});
+m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+document.addEventListener('click',function(e){if(!m.contains(e.target))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){set(false);b.focus()}});})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "afcd936508c34dafac2e2f9398099a9d"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
